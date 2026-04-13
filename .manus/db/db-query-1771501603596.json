@@ -1,0 +1,40 @@
+{
+  "query": "SELECT * FROM categories ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT * FROM categories ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "بخاخ",
+      "createdAt": "2026-02-19 11:45:15"
+    },
+    {
+      "id": "2",
+      "name": "عبوات",
+      "createdAt": "2026-02-19 11:46:40"
+    },
+    {
+      "id": "3",
+      "name": "مضخات",
+      "createdAt": "2026-02-19 11:46:40"
+    },
+    {
+      "id": "4",
+      "name": "بخاخات",
+      "createdAt": "2026-02-19 11:46:40"
+    },
+    {
+      "id": "5",
+      "name": "أغطية",
+      "createdAt": "2026-02-19 11:46:40"
+    },
+    {
+      "id": "6",
+      "name": "مطربانات",
+      "createdAt": "2026-02-19 11:46:40"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcreatedAt\n1\tبخاخ\t2026-02-19 11:45:15\n2\tعبوات\t2026-02-19 11:46:40\n3\tمضخات\t2026-02-19 11:46:40\n4\tبخاخات\t2026-02-19 11:46:40\n5\tأغطية\t2026-02-19 11:46:40\n6\tمطربانات\t2026-02-19 11:46:40\n",
+  "stderr": "",
+  "execution_time_ms": 354
+}

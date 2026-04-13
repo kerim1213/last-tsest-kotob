@@ -1,0 +1,210 @@
+{
+  "query": "SELECT p.id, p.name, c.slug as catSlug FROM products p JOIN categories c ON p.categoryId = c.id WHERE p.isActive = 1 ORDER BY c.slug, p.id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT p.id, p.name, c.slug as catSlug FROM products p JOIN categories c ON p.categoryId = c.id WHERE p.isActive = 1 ORDER BY c.slug, p.id;",
+  "rows": [
+    {
+      "id": "90012",
+      "name": "زيت جوز الهند الخام",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90013",
+      "name": "شمع النحل الأبيض",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90014",
+      "name": "سيليكون ميكا (Dimethicone)",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90015",
+      "name": "جلسرين نباتي",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90016",
+      "name": "حمض الستيريك",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90017",
+      "name": "صبغة حمراء قرمزية",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90018",
+      "name": "صبغة بيج طبيعي",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90019",
+      "name": "صبغة بني شوكولاتة",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90020",
+      "name": "صبغة وردي فاتح",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90021",
+      "name": "صبغة أسود كثيف",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "120001",
+      "name": "حامض الستريك",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120002",
+      "name": "صودا الخبز الصناعية",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120003",
+      "name": "كلوريد الكالسيوم",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120004",
+      "name": "هيدروكسيد الصوديوم",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120005",
+      "name": "حامض الخليك",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120006",
+      "name": "شمع النحل الطبيعي",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120007",
+      "name": "زيت جوز الهند الخام",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120008",
+      "name": "نشا الذرة",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120009",
+      "name": "صمغ الغوار",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120010",
+      "name": "سليلوز الخشب",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120016",
+      "name": "مسحوق صبغ أحمر",
+      "catSlug": "sibaghat-jafa"
+    },
+    {
+      "id": "120017",
+      "name": "مسحوق صبغ أزرق",
+      "catSlug": "sibaghat-jafa"
+    },
+    {
+      "id": "120018",
+      "name": "مسحوق صبغ أبيض",
+      "catSlug": "sibaghat-jafa"
+    },
+    {
+      "id": "120019",
+      "name": "مسحوق صبغ بني",
+      "catSlug": "sibaghat-jafa"
+    },
+    {
+      "id": "120020",
+      "name": "مسحوق صبغ برتقالي",
+      "catSlug": "sibaghat-jafa"
+    },
+    {
+      "id": "120011",
+      "name": "صبغة حمراء سائلة",
+      "catSlug": "sibaghat-saila"
+    },
+    {
+      "id": "120012",
+      "name": "صبغة زرقاء سائلة",
+      "catSlug": "sibaghat-saila"
+    },
+    {
+      "id": "120013",
+      "name": "صبغة صفراء سائلة",
+      "catSlug": "sibaghat-saila"
+    },
+    {
+      "id": "120014",
+      "name": "صبغة خضراء سائلة",
+      "catSlug": "sibaghat-saila"
+    },
+    {
+      "id": "120015",
+      "name": "صبغة سوداء سائلة",
+      "catSlug": "sibaghat-saila"
+    },
+    {
+      "id": "90002",
+      "name": "زجاجة بلاستيكية شفافة 100مل",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90003",
+      "name": "زجاجة بلاستيكية مع مضخة 200مل",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90004",
+      "name": "علبة كريم بلاستيكية 50مل",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90005",
+      "name": "زجاجة رذاذ بلاستيكية 150مل",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90006",
+      "name": "أنبوب بلاستيكي مرن 75مل",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90007",
+      "name": "زجاجة زجاجية فاخرة 50مل",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90008",
+      "name": "قارورة زجاجية مستديرة 100مل",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90009",
+      "name": "زجاجة زجاجية مع رذاذ 30مل",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90010",
+      "name": "برطمان زجاجي واسع 200مل",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90011",
+      "name": "زجاجة زجاجية مربعة 75مل",
+      "catSlug": "ubwat-zujajiya"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcatSlug\n90012\tزيت جوز الهند الخام\tal-mawad-al-awliya\n90013\tشمع النحل الأبيض\tal-mawad-al-awliya\n90014\tسيليكون ميكا (Dimethicone)\tal-mawad-al-awliya\n90015\tجلسرين نباتي\tal-mawad-al-awliya\n90016\tحمض الستيريك\tal-mawad-al-awliya\n90017\tصبغة حمراء قرمزية\tal-sibaghat\n90018\tصبغة بيج طبيعي\tal-sibaghat\n90019\tصبغة بني شوكولاتة\tal-sibaghat\n90020\tصبغة وردي فاتح\tal-sibaghat\n90021\tصبغة أسود كثيف\tal-sibaghat\n120001\tحامض الستريك\tmawad-kimiyaiya\n120002\tصودا الخبز الصناعية\tmawad-kimiyaiya\n120003\tكلوريد الكالسيوم\tmawad-kimiyaiya\n120004\tهيدروكسيد الصوديوم\tmawad-kimiyaiya\n120005\tحامض الخليك\tmawad-kimiyaiya\n120006\tشمع النحل الطبيعي\tmawad-tabiiya\n120007\tزيت جوز الهند الخام\tmawad-tabiiya\n120008\tنشا الذرة\tmawad-tabiiya\n120009\tصمغ الغوار\tmawad-tabiiya\n120010\tسليلوز الخشب\tmawad-tabiiya\n120016\tمسحوق صبغ أحمر\tsibaghat-jafa\n120017\tمسحوق صبغ أزرق\tsibaghat-jafa\n120018\tمسحوق صبغ أبيض\tsibaghat-jafa\n120019\tمسحوق صبغ بني\tsibaghat-jafa\n120020\tمسحوق صبغ برتقالي\tsibaghat-jafa\n120011\tصبغة حمراء سائلة\tsibaghat-saila\n120012\tصبغة زرقاء سائلة\tsibaghat-saila\n120013\tصبغة صفراء سائلة\tsibaghat-saila\n120014\tصبغة خضراء سائلة\tsibaghat-saila\n120015\tصبغة سوداء سائلة\tsibaghat-saila\n90002\tزجاجة بلاستيكية شفافة 100مل\tubwat-blastikiya\n90003\tزجاجة بلاستيكية مع مضخة 200مل\tubwat-blastikiya\n90004\tعلبة كريم بلاستيكية 50مل\tubwat-blastikiya\n90005\tزجاجة رذاذ بلاستيكية 150مل\tubwat-blastikiya\n90006\tأنبوب بلاستيكي مرن 75مل\tubwat-blastikiya\n90007\tزجاجة زجاجية فاخرة 50مل\tubwat-zujajiya\n90008\tقارورة زجاجية مستديرة 100مل\tubwat-zujajiya\n90009\tزجاجة زجاجية مع رذاذ 30مل\tubwat-zujajiya\n90010\tبرطمان زجاجي واسع 200مل\tubwat-zujajiya\n90011\tزجاجة زجاجية مربعة 75مل\tubwat-zujajiya\n",
+  "stderr": "",
+  "execution_time_ms": 1636
+}

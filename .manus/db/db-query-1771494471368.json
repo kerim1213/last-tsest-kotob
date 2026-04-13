@@ -1,0 +1,26 @@
+{
+  "query": "SELECT id, openId, name, email, role, loginMethod FROM users LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, openId, name, email, role, loginMethod FROM users LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "openId": "RmoiXc6K4XhDtpbidXLNNX",
+      "name": "kerim albayrak",
+      "email": "kerim1albayrak@gmail.com",
+      "role": "admin",
+      "loginMethod": "google"
+    },
+    {
+      "id": "30152",
+      "openId": "google:100877910058091556214",
+      "name": "kerim albayrak",
+      "email": "kerim1albayrak@gmail.com",
+      "role": "user",
+      "loginMethod": "google"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\topenId\tname\temail\trole\tloginMethod\n1\tRmoiXc6K4XhDtpbidXLNNX\tkerim albayrak\tkerim1albayrak@gmail.com\tadmin\tgoogle\n30152\tgoogle:100877910058091556214\tkerim albayrak\tkerim1albayrak@gmail.com\tuser\tgoogle\n",
+  "stderr": "",
+  "execution_time_ms": 420
+}

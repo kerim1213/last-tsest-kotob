@@ -1,0 +1,98 @@
+{
+  "query": "SELECT c.id, c.name, c.slug, c.parentId, c.isHidden, COUNT(p.id) as productCount FROM categories c LEFT JOIN products p ON p.categoryId = c.id GROUP BY c.id ORDER BY c.id DESC LIMIT 15;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT c.id, c.name, c.slug, c.parentId, c.isHidden, COUNT(p.id) as productCount FROM categories c LEFT JOIN products p ON p.categoryId = c.id GROUP BY c.id ORDER BY c.id DESC LIMIT 15;",
+  "rows": [
+    {
+      "id": "90008",
+      "name": "فرعية لقسم new",
+      "slug": "فرعية-لقسم-new",
+      "parentId": "90007",
+      "isHidden": "0",
+      "productCount": "0"
+    },
+    {
+      "id": "90007",
+      "name": "قسم new",
+      "slug": "قسم-new",
+      "parentId": "NULL",
+      "isHidden": "0",
+      "productCount": "0"
+    },
+    {
+      "id": "90004",
+      "name": "صباغات جافة",
+      "slug": "sibaghat-jafa",
+      "parentId": "60003",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "90003",
+      "name": "صباغات سائلة",
+      "slug": "sibaghat-saila",
+      "parentId": "60003",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "90002",
+      "name": "مواد طبيعية",
+      "slug": "mawad-tabiiya",
+      "parentId": "60002",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "90001",
+      "name": "مواد كيميائية",
+      "slug": "mawad-kimiyaiya",
+      "parentId": "60002",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "60005",
+      "name": "عبوات زجاجية",
+      "slug": "ubwat-zujajiya",
+      "parentId": "60001",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "60004",
+      "name": "عبوات بلاستيكية",
+      "slug": "ubwat-blastikiya",
+      "parentId": "60001",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "60003",
+      "name": "الصباغات",
+      "slug": "al-sibaghat",
+      "parentId": "NULL",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "60002",
+      "name": "المواد الأولية",
+      "slug": "al-mawad-al-awliya",
+      "parentId": "NULL",
+      "isHidden": "0",
+      "productCount": "5"
+    },
+    {
+      "id": "60001",
+      "name": "العبوات",
+      "slug": "al-ubwat",
+      "parentId": "NULL",
+      "isHidden": "0",
+      "productCount": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tslug\tparentId\tisHidden\tproductCount\n90008\tفرعية لقسم new\tفرعية-لقسم-new\t90007\t0\t0\n90007\tقسم new\tقسم-new\tNULL\t0\t0\n90004\tصباغات جافة\tsibaghat-jafa\t60003\t0\t5\n90003\tصباغات سائلة\tsibaghat-saila\t60003\t0\t5\n90002\tمواد طبيعية\tmawad-tabiiya\t60002\t0\t5\n90001\tمواد كيميائية\tmawad-kimiyaiya\t60002\t0\t5\n60005\tعبوات زجاجية\tubwat-zujajiya\t60001\t0\t5\n60004\tعبوات بلاستيكية\tubwat-blastikiya\t60001\t0\t5\n60003\tالصباغات\tal-sibaghat\tNULL\t0\t5\n60002\tالمواد الأولية\tal-mawad-al-awliya\tNULL\t0\t5\n60001\tالعبوات\tal-ubwat\tNULL\t0\t0\n",
+  "stderr": "",
+  "execution_time_ms": 1623
+}

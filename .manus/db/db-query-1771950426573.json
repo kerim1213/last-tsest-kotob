@@ -1,0 +1,76 @@
+{
+  "query": "SELECT id, name, slug, imageUrl FROM categories ORDER BY sortOrder LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, name, slug, imageUrl FROM categories ORDER BY sortOrder LIMIT 20;",
+  "rows": [
+    {
+      "id": "90008",
+      "name": "فرعية لقسم new",
+      "slug": "فرعية-لقسم-new",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "60004",
+      "name": "عبوات بلاستيكية",
+      "slug": "ubwat-blastikiya",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "60001",
+      "name": "العبوات",
+      "slug": "al-ubwat",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "90007",
+      "name": "قسم new",
+      "slug": "قسم-new",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "60005",
+      "name": "عبوات زجاجية",
+      "slug": "ubwat-zujajiya",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "60002",
+      "name": "المواد الأولية",
+      "slug": "al-mawad-al-awliya",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "90001",
+      "name": "مواد كيميائية",
+      "slug": "mawad-kimiyaiya",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "90003",
+      "name": "صباغات سائلة",
+      "slug": "sibaghat-saila",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "90004",
+      "name": "صباغات جافة",
+      "slug": "sibaghat-jafa",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "90002",
+      "name": "مواد طبيعية",
+      "slug": "mawad-tabiiya",
+      "imageUrl": "NULL"
+    },
+    {
+      "id": "60003",
+      "name": "الصباغات",
+      "slug": "al-sibaghat",
+      "imageUrl": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tslug\timageUrl\n90008\tفرعية لقسم new\tفرعية-لقسم-new\tNULL\n60004\tعبوات بلاستيكية\tubwat-blastikiya\tNULL\n60001\tالعبوات\tal-ubwat\tNULL\n90007\tقسم new\tقسم-new\tNULL\n60005\tعبوات زجاجية\tubwat-zujajiya\tNULL\n60002\tالمواد الأولية\tal-mawad-al-awliya\tNULL\n90001\tمواد كيميائية\tmawad-kimiyaiya\tNULL\n90003\tصباغات سائلة\tsibaghat-saila\tNULL\n90004\tصباغات جافة\tsibaghat-jafa\tNULL\n90002\tمواد طبيعية\tmawad-tabiiya\tNULL\n60003\tالصباغات\tal-sibaghat\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 1616
+}

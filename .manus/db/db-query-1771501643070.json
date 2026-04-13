@@ -1,0 +1,165 @@
+{
+  "query": "SELECT id, name, category FROM products ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, name, category FROM products ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "مضخة لوشن بلاستيك أبيض A69 سن 24",
+      "category": "pumps"
+    },
+    {
+      "id": "2",
+      "name": "مضخة لوشن بلاستيك أبيض A513 سن 28",
+      "category": "pumps"
+    },
+    {
+      "id": "3",
+      "name": "مضخة لوشن بلاستيك أبيض A515 سن 28",
+      "category": "pumps"
+    },
+    {
+      "id": "4",
+      "name": "مضخة لوشن بلاستيك أسود B515 سن 28",
+      "category": "pumps"
+    },
+    {
+      "id": "5",
+      "name": "مضخة لوشن بلاستيك أسود B70 سن 24",
+      "category": "pumps"
+    },
+    {
+      "id": "6",
+      "name": "مضخة لوشن بلاستيك أبيض A70 سن 24",
+      "category": "pumps"
+    },
+    {
+      "id": "7",
+      "name": "مضخة كريم بلاستيك أبيض A420 سن 24",
+      "category": "pumps"
+    },
+    {
+      "id": "8",
+      "name": "مضخة كريم بلاستيك أسود B68 سن 24",
+      "category": "pumps"
+    },
+    {
+      "id": "9",
+      "name": "بخاخ بلاستيك أسود B166 سن 20",
+      "category": "sprays"
+    },
+    {
+      "id": "10",
+      "name": "بخاخ بلاستيك أبيض E166 سن 20",
+      "category": "sprays"
+    },
+    {
+      "id": "11",
+      "name": "بخاخ ويندكس بلاستيك أبيض A505",
+      "category": "sprays"
+    },
+    {
+      "id": "12",
+      "name": "بخاخ بلاستيك أبيض A62 سن 24",
+      "category": "sprays"
+    },
+    {
+      "id": "13",
+      "name": "بخاخ بلاستيك أسود C62 سن 24",
+      "category": "sprays"
+    },
+    {
+      "id": "14",
+      "name": "بخاخ بلاستيك أصفر B475 سن 18",
+      "category": "sprays"
+    },
+    {
+      "id": "15",
+      "name": "بخاخ بلاستيك أبيض A475 سن 18",
+      "category": "sprays"
+    },
+    {
+      "id": "16",
+      "name": "غطاء بريس بلاستيك أسود سن 28",
+      "category": "caps"
+    },
+    {
+      "id": "17",
+      "name": "غطاء بريس بلاستيك أسود سن 24",
+      "category": "caps"
+    },
+    {
+      "id": "18",
+      "name": "غطاء بلاستيك أسود سن 69",
+      "category": "caps"
+    },
+    {
+      "id": "19",
+      "name": "غطاء بلاستيك أسود سن 100",
+      "category": "caps"
+    },
+    {
+      "id": "20",
+      "name": "غطاء بلاستيك أسود سن 63",
+      "category": "caps"
+    },
+    {
+      "id": "21",
+      "name": "عبوة بلاستيك شفافة مخصورة 250 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "22",
+      "name": "عبوة بلاستيك حليبي 100 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "23",
+      "name": "عبوة لوشن شفافة 300 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "24",
+      "name": "عبوة شفافة مربعة 500 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "25",
+      "name": "عبوة أديداس شفافة 200 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "26",
+      "name": "عبوة بلاستيك شفافة 40 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "27",
+      "name": "عبوة بلاستيك شفافة 500 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "28",
+      "name": "عبوة بلاستيك شفافة 250 مل",
+      "category": "bottles"
+    },
+    {
+      "id": "29",
+      "name": "مطربان بلاستيك شفاف 1100 مل",
+      "category": "jars"
+    },
+    {
+      "id": "30",
+      "name": "مطربان شفاف مربع 670 مل",
+      "category": "jars"
+    },
+    {
+      "id": "30001",
+      "name": "منتج تجريبي ",
+      "category": "بخاخ"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcategory\n1\tمضخة لوشن بلاستيك أبيض A69 سن 24\tpumps\n2\tمضخة لوشن بلاستيك أبيض A513 سن 28\tpumps\n3\tمضخة لوشن بلاستيك أبيض A515 سن 28\tpumps\n4\tمضخة لوشن بلاستيك أسود B515 سن 28\tpumps\n5\tمضخة لوشن بلاستيك أسود B70 سن 24\tpumps\n6\tمضخة لوشن بلاستيك أبيض A70 سن 24\tpumps\n7\tمضخة كريم بلاستيك أبيض A420 سن 24\tpumps\n8\tمضخة كريم بلاستيك أسود B68 سن 24\tpumps\n9\tبخاخ بلاستيك أسود B166 سن 20\tsprays\n10\tبخاخ بلاستيك أبيض E166 سن 20\tsprays\n11\tبخاخ ويندكس بلاستيك أبيض A505\tsprays\n12\tبخاخ بلاستيك أبيض A62 سن 24\tsprays\n13\tبخاخ بلاستيك أسود C62 سن 24\tsprays\n14\tبخاخ بلاستيك أصفر B475 سن 18\tsprays\n15\tبخاخ بلاستيك أبيض A475 سن 18\tsprays\n16\tغطاء بريس بلاستيك أسود سن 28\tcaps\n17\tغطاء بريس بلاستيك أسود سن 24\tcaps\n18\tغطاء بلاستيك أسود سن 69\tcaps\n19\tغطاء بلاستيك أسود سن 100\tcaps\n20\tغطاء بلاستيك أسود سن 63\tcaps\n21\tعبوة بلاستيك شفافة مخصورة 250 مل\tbottles\n22\tعبوة بلاستيك حليبي 100 مل\tbottles\n23\tعبوة لوشن شفافة 300 مل\tbottles\n24\tعبوة شفافة مربعة 500 مل\tbottles\n25\tعبوة أديداس شفافة 200 مل\tbottles\n26\tعبوة بلاستيك شفافة 40 مل\tbottles\n27\tعبوة بلاستيك شفافة 500 مل\tbottles\n28\tعبوة بلاستيك شفافة 250 مل\tbottles\n29\tمطربان بلاستيك شفاف 1100 مل\tjars\n30\tمطربان شفاف مربع 670 مل\tjars\n30001\tمنتج تجريبي \tبخاخ\n",
+  "stderr": "",
+  "execution_time_ms": 355
+}

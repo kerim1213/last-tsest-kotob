@@ -1,0 +1,80 @@
+{
+  "query": "SELECT id, pageTitle, slug, SUBSTRING(heroImageUrl, 1, 80) as heroImg, isVisible FROM section_pages ORDER BY sortOrder;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, pageTitle, slug, SUBSTRING(heroImageUrl, 1, 80) as heroImg, isVisible FROM section_pages ORDER BY sortOrder;",
+  "rows": [
+    {
+      "id": "1",
+      "pageTitle": "مواد الأدوية والسواغات",
+      "slug": "mawad-adwiya-sawaghat",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/CMTUyRLU",
+      "isVisible": "1"
+    },
+    {
+      "id": "4",
+      "pageTitle": "المواد البيطرية",
+      "slug": "mawad-baytariya",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/VWCVEoFO",
+      "isVisible": "1"
+    },
+    {
+      "id": "5",
+      "pageTitle": "المواد الزراعية",
+      "slug": "mawad-ziraiya",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/xBBxSXhC",
+      "isVisible": "1"
+    },
+    {
+      "id": "6",
+      "pageTitle": "المواد الأولية للمنظفات",
+      "slug": "mawad-munazifat",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/nGSiQbpG",
+      "isVisible": "1"
+    },
+    {
+      "id": "7",
+      "pageTitle": "الأصبغة والمولونات",
+      "slug": "asbigha-mawlwnat",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/qfYAHaML",
+      "isVisible": "1"
+    },
+    {
+      "id": "8",
+      "pageTitle": "مستحضرات التجميل",
+      "slug": "mustahdaraat-tajmil",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/ECNzGCSP",
+      "isVisible": "1"
+    },
+    {
+      "id": "9",
+      "pageTitle": "الزيوت والعطور",
+      "slug": "zuyut-utur",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/VegFldku",
+      "isVisible": "1"
+    },
+    {
+      "id": "10",
+      "pageTitle": "مستلزمات التعبئة والتغليف",
+      "slug": "mustlzmat-tabiya-taghlif",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/nPqiLDFy",
+      "isVisible": "1"
+    },
+    {
+      "id": "11",
+      "pageTitle": "المواد بالتجزئة للطلاب",
+      "slug": "mawad-tajzia-tullab",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/pZWDkRAa",
+      "isVisible": "1"
+    },
+    {
+      "id": "12",
+      "pageTitle": "الإضافات الغذائية",
+      "slug": "idafat-ghazaiya",
+      "heroImg": "https://files.manuscdn.com/user_upload_by_module/session_file/108749648/nOUcVMot",
+      "isVisible": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpageTitle\tslug\theroImg\tisVisible\n1\tمواد الأدوية والسواغات\tmawad-adwiya-sawaghat\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/CMTUyRLU\t1\n4\tالمواد البيطرية\tmawad-baytariya\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/VWCVEoFO\t1\n5\tالمواد الزراعية\tmawad-ziraiya\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/xBBxSXhC\t1\n6\tالمواد الأولية للمنظفات\tmawad-munazifat\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/nGSiQbpG\t1\n7\tالأصبغة والمولونات\tasbigha-mawlwnat\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/qfYAHaML\t1\n8\tمستحضرات التجميل\tmustahdaraat-tajmil\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/ECNzGCSP\t1\n9\tالزيوت والعطور\tzuyut-utur\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/VegFldku\t1\n10\tمستلزمات التعبئة والتغليف\tmustlzmat-tabiya-taghlif\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/nPqiLDFy\t1\n11\tالمواد بالتجزئة للطلاب\tmawad-tajzia-tullab\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/pZWDkRAa\t1\n12\tالإضافات الغذائية\tidafat-ghazaiya\thttps://files.manuscdn.com/user_upload_by_module/session_file/108749648/nOUcVMot\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1551
+}

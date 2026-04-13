@@ -1,0 +1,227 @@
+{
+  "query": "SELECT id, name, price, wholesalePrice, unitsPerCase FROM products ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, name, price, wholesalePrice, unitsPerCase FROM products ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "مضخة لوشن بلاستيك أبيض A69 سن 24",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "2",
+      "name": "مضخة لوشن بلاستيك أبيض A513 سن 28",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "3",
+      "name": "مضخة لوشن بلاستيك أبيض A515 سن 28",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "4",
+      "name": "مضخة لوشن بلاستيك أسود B515 سن 28",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "5",
+      "name": "مضخة لوشن بلاستيك أسود B70 سن 24",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "6",
+      "name": "مضخة لوشن بلاستيك أبيض A70 سن 24",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "7",
+      "name": "مضخة كريم بلاستيك أبيض A420 سن 24",
+      "price": "13.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "8",
+      "name": "مضخة كريم بلاستيك أسود B68 سن 24",
+      "price": "17.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "9",
+      "name": "بخاخ بلاستيك أسود B166 سن 20",
+      "price": "6.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "10",
+      "name": "بخاخ بلاستيك أبيض E166 سن 20",
+      "price": "6.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "11",
+      "name": "بخاخ ويندكس بلاستيك أبيض A505",
+      "price": "13.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "12",
+      "name": "بخاخ بلاستيك أبيض A62 سن 24",
+      "price": "6.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "13",
+      "name": "بخاخ بلاستيك أسود C62 سن 24",
+      "price": "6.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "14",
+      "name": "بخاخ بلاستيك أصفر B475 سن 18",
+      "price": "5.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "15",
+      "name": "بخاخ بلاستيك أبيض A475 سن 18",
+      "price": "5.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "16",
+      "name": "غطاء بريس بلاستيك أسود سن 28",
+      "price": "8.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "17",
+      "name": "غطاء بريس بلاستيك أسود سن 24",
+      "price": "9.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "18",
+      "name": "غطاء بلاستيك أسود سن 69",
+      "price": "5.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "19",
+      "name": "غطاء بلاستيك أسود سن 100",
+      "price": "7.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "20",
+      "name": "غطاء بلاستيك أسود سن 63",
+      "price": "4.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "21",
+      "name": "عبوة بلاستيك شفافة مخصورة 250 مل",
+      "price": "13.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "22",
+      "name": "عبوة بلاستيك حليبي 100 مل",
+      "price": "12.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "23",
+      "name": "عبوة لوشن شفافة 300 مل",
+      "price": "15.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "24",
+      "name": "عبوة شفافة مربعة 500 مل",
+      "price": "16.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "25",
+      "name": "عبوة أديداس شفافة 200 مل",
+      "price": "12.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "26",
+      "name": "عبوة بلاستيك شفافة 40 مل",
+      "price": "10.10",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "27",
+      "name": "عبوة بلاستيك شفافة 500 مل",
+      "price": "16.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "28",
+      "name": "عبوة بلاستيك شفافة 250 مل",
+      "price": "14.50",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "29",
+      "name": "مطربان بلاستيك شفاف 1100 مل",
+      "price": "25.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "30",
+      "name": "مطربان شفاف مربع 670 مل",
+      "price": "17.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    },
+    {
+      "id": "60001",
+      "name": "منتج تجريبي كيلو",
+      "price": "10.00",
+      "wholesalePrice": "NULL",
+      "unitsPerCase": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tprice\twholesalePrice\tunitsPerCase\n1\tمضخة لوشن بلاستيك أبيض A69 سن 24\t9.50\tNULL\t1\n2\tمضخة لوشن بلاستيك أبيض A513 سن 28\t9.50\tNULL\t1\n3\tمضخة لوشن بلاستيك أبيض A515 سن 28\t9.50\tNULL\t1\n4\tمضخة لوشن بلاستيك أسود B515 سن 28\t9.50\tNULL\t1\n5\tمضخة لوشن بلاستيك أسود B70 سن 24\t9.50\tNULL\t1\n6\tمضخة لوشن بلاستيك أبيض A70 سن 24\t9.50\tNULL\t1\n7\tمضخة كريم بلاستيك أبيض A420 سن 24\t13.00\tNULL\t1\n8\tمضخة كريم بلاستيك أسود B68 سن 24\t17.00\tNULL\t1\n9\tبخاخ بلاستيك أسود B166 سن 20\t6.00\tNULL\t1\n10\tبخاخ بلاستيك أبيض E166 سن 20\t6.00\tNULL\t1\n11\tبخاخ ويندكس بلاستيك أبيض A505\t13.00\tNULL\t1\n12\tبخاخ بلاستيك أبيض A62 سن 24\t6.50\tNULL\t1\n13\tبخاخ بلاستيك أسود C62 سن 24\t6.50\tNULL\t1\n14\tبخاخ بلاستيك أصفر B475 سن 18\t5.00\tNULL\t1\n15\tبخاخ بلاستيك أبيض A475 سن 18\t5.00\tNULL\t1\n16\tغطاء بريس بلاستيك أسود سن 28\t8.00\tNULL\t1\n17\tغطاء بريس بلاستيك أسود سن 24\t9.50\tNULL\t1\n18\tغطاء بلاستيك أسود سن 69\t5.00\tNULL\t1\n19\tغطاء بلاستيك أسود سن 100\t7.50\tNULL\t1\n20\tغطاء بلاستيك أسود سن 63\t4.50\tNULL\t1\n21\tعبوة بلاستيك شفافة مخصورة 250 مل\t13.00\tNULL\t1\n22\tعبوة بلاستيك حليبي 100 مل\t12.00\tNULL\t1\n23\tعبوة لوشن شفافة 300 مل\t15.00\tNULL\t1\n24\tعبوة شفافة مربعة 500 مل\t16.00\tNULL\t1\n25\tعبوة أديداس شفافة 200 مل\t12.50\tNULL\t1\n26\tعبوة بلاستيك شفافة 40 مل\t10.10\tNULL\t1\n27\tعبوة بلاستيك شفافة 500 مل\t16.00\tNULL\t1\n28\tعبوة بلاستيك شفافة 250 مل\t14.50\tNULL\t1\n29\tمطربان بلاستيك شفاف 1100 مل\t25.00\tNULL\t1\n30\tمطربان شفاف مربع 670 مل\t17.00\tNULL\t1\n60001\tمنتج تجريبي كيلو\t10.00\tNULL\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1532
+}

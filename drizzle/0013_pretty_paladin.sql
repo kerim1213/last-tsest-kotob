@@ -1,0 +1,1 @@
+ALTER TABLE `staff_pending_emails` MODIFY COLUMN `permissions` text NOT NULL;

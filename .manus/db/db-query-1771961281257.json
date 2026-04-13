@@ -1,0 +1,220 @@
+{
+  "query": "SELECT ca.id, ca.slug, ca.name, ca.type, c.slug as catSlug FROM category_attributes ca JOIN categories c ON ca.categoryId = c.id ORDER BY c.slug, ca.id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT ca.id, ca.slug, ca.name, ca.type, c.slug as catSlug FROM category_attributes ca JOIN categories c ON ca.categoryId = c.id ORDER BY c.slug, ca.id;",
+  "rows": [
+    {
+      "id": "10",
+      "slug": "naw-mawad",
+      "name": "النوع",
+      "type": "select",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "11",
+      "slug": "wazn",
+      "name": "الوزن",
+      "type": "select",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "12",
+      "slug": "asl",
+      "name": "الأصل",
+      "type": "select",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "40",
+      "slug": "naw-mawad",
+      "name": "النوع",
+      "type": "select",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "41",
+      "slug": "wazn",
+      "name": "الوزن",
+      "type": "select",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "42",
+      "slug": "asl",
+      "name": "الأصل",
+      "type": "select",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "13",
+      "slug": "lawn-sibagha",
+      "name": "اللون",
+      "type": "multiselect",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "14",
+      "slug": "tarkiz",
+      "name": "التركيز",
+      "type": "multiselect",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "15",
+      "slug": "istikhdm",
+      "name": "الاستخدام",
+      "type": "multiselect",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "43",
+      "slug": "lawn-sibagha",
+      "name": "اللون",
+      "type": "multiselect",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "44",
+      "slug": "tarkiz",
+      "name": "التركيز",
+      "type": "multiselect",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "45",
+      "slug": "istikhdm",
+      "name": "الاستخدام",
+      "type": "multiselect",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "1",
+      "slug": "hajm",
+      "name": "الحجم",
+      "type": "select",
+      "catSlug": "al-ubwat"
+    },
+    {
+      "id": "2",
+      "slug": "madda",
+      "name": "المادة",
+      "type": "select",
+      "catSlug": "al-ubwat"
+    },
+    {
+      "id": "3",
+      "slug": "lawn",
+      "name": "اللون",
+      "type": "select",
+      "catSlug": "al-ubwat"
+    },
+    {
+      "id": "31",
+      "slug": "hajm",
+      "name": "الحجم",
+      "type": "select",
+      "catSlug": "al-ubwat"
+    },
+    {
+      "id": "32",
+      "slug": "madda",
+      "name": "المادة",
+      "type": "select",
+      "catSlug": "al-ubwat"
+    },
+    {
+      "id": "33",
+      "slug": "lawn",
+      "name": "اللون",
+      "type": "select",
+      "catSlug": "al-ubwat"
+    },
+    {
+      "id": "4",
+      "slug": "hajm",
+      "name": "الحجم",
+      "type": "select",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "5",
+      "slug": "naw-blastik",
+      "name": "نوع البلاستيك",
+      "type": "select",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "6",
+      "slug": "shakl",
+      "name": "الشكل",
+      "type": "select",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "34",
+      "slug": "hajm",
+      "name": "الحجم",
+      "type": "select",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "35",
+      "slug": "naw-blastik",
+      "name": "نوع البلاستيك",
+      "type": "select",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "36",
+      "slug": "shakl",
+      "name": "الشكل",
+      "type": "select",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "7",
+      "slug": "hajm-zujaj",
+      "name": "الحجم",
+      "type": "select",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "8",
+      "slug": "shakl-zujaj",
+      "name": "الشكل",
+      "type": "select",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "9",
+      "slug": "ghita",
+      "name": "الغطاء",
+      "type": "select",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "37",
+      "slug": "hajm-zujaj",
+      "name": "الحجم",
+      "type": "select",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "38",
+      "slug": "shakl-zujaj",
+      "name": "الشكل",
+      "type": "select",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "39",
+      "slug": "ghita",
+      "name": "الغطاء",
+      "type": "select",
+      "catSlug": "ubwat-zujajiya"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tslug\tname\ttype\tcatSlug\n10\tnaw-mawad\tالنوع\tselect\tal-mawad-al-awliya\n11\twazn\tالوزن\tselect\tal-mawad-al-awliya\n12\tasl\tالأصل\tselect\tal-mawad-al-awliya\n40\tnaw-mawad\tالنوع\tselect\tal-mawad-al-awliya\n41\twazn\tالوزن\tselect\tal-mawad-al-awliya\n42\tasl\tالأصل\tselect\tal-mawad-al-awliya\n13\tlawn-sibagha\tاللون\tmultiselect\tal-sibaghat\n14\ttarkiz\tالتركيز\tmultiselect\tal-sibaghat\n15\tistikhdm\tالاستخدام\tmultiselect\tal-sibaghat\n43\tlawn-sibagha\tاللون\tmultiselect\tal-sibaghat\n44\ttarkiz\tالتركيز\tmultiselect\tal-sibaghat\n45\tistikhdm\tالاستخدام\tmultiselect\tal-sibaghat\n1\thajm\tالحجم\tselect\tal-ubwat\n2\tmadda\tالمادة\tselect\tal-ubwat\n3\tlawn\tاللون\tselect\tal-ubwat\n31\thajm\tالحجم\tselect\tal-ubwat\n32\tmadda\tالمادة\tselect\tal-ubwat\n33\tlawn\tاللون\tselect\tal-ubwat\n4\thajm\tالحجم\tselect\tubwat-blastikiya\n5\tnaw-blastik\tنوع البلاستيك\tselect\tubwat-blastikiya\n6\tshakl\tالشكل\tselect\tubwat-blastikiya\n34\thajm\tالحجم\tselect\tubwat-blastikiya\n35\tnaw-blastik\tنوع البلاستيك\tselect\tubwat-blastikiya\n36\tshakl\tالشكل\tselect\tubwat-blastikiya\n7\thajm-zujaj\tالحجم\tselect\tubwat-zujajiya\n8\tshakl-zujaj\tالشكل\tselect\tubwat-zujajiya\n9\tghita\tالغطاء\tselect\tubwat-zujajiya\n37\thajm-zujaj\tالحجم\tselect\tubwat-zujajiya\n38\tshakl-zujaj\tالشكل\tselect\tubwat-zujajiya\n39\tghita\tالغطاء\tselect\tubwat-zujajiya\n",
+  "stderr": "",
+  "execution_time_ms": 1549
+}

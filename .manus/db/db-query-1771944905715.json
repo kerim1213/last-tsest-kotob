@@ -1,0 +1,136 @@
+{
+  "query": "SELECT id, dayKey, dayLabel, isOpen, openTime, closeTime, sortOrder FROM working_hours ORDER BY sortOrder;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, dayKey, dayLabel, isOpen, openTime, closeTime, sortOrder FROM working_hours ORDER BY sortOrder;",
+  "rows": [
+    {
+      "id": "8",
+      "dayKey": "sunday",
+      "dayLabel": "الأحد",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "0"
+    },
+    {
+      "id": "1",
+      "dayKey": "sun",
+      "dayLabel": "الأحد",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "0"
+    },
+    {
+      "id": "2",
+      "dayKey": "mon",
+      "dayLabel": "الاثنين",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "1"
+    },
+    {
+      "id": "9",
+      "dayKey": "monday",
+      "dayLabel": "الاثنين",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "1"
+    },
+    {
+      "id": "3",
+      "dayKey": "tue",
+      "dayLabel": "الثلاثاء",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "2"
+    },
+    {
+      "id": "10",
+      "dayKey": "tuesday",
+      "dayLabel": "الثلاثاء",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "2"
+    },
+    {
+      "id": "4",
+      "dayKey": "wed",
+      "dayLabel": "الأربعاء",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "3"
+    },
+    {
+      "id": "11",
+      "dayKey": "wednesday",
+      "dayLabel": "الأربعاء",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "3"
+    },
+    {
+      "id": "5",
+      "dayKey": "thu",
+      "dayLabel": "الخميس",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "4"
+    },
+    {
+      "id": "12",
+      "dayKey": "thursday",
+      "dayLabel": "الخميس",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "17:00",
+      "sortOrder": "4"
+    },
+    {
+      "id": "6",
+      "dayKey": "sat",
+      "dayLabel": "السبت",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "14:00",
+      "sortOrder": "5"
+    },
+    {
+      "id": "13",
+      "dayKey": "saturday",
+      "dayLabel": "السبت",
+      "isOpen": "1",
+      "openTime": "08:00",
+      "closeTime": "14:00",
+      "sortOrder": "5"
+    },
+    {
+      "id": "7",
+      "dayKey": "fri",
+      "dayLabel": "الجمعة",
+      "isOpen": "0",
+      "openTime": "00:00",
+      "closeTime": "00:00",
+      "sortOrder": "6"
+    },
+    {
+      "id": "14",
+      "dayKey": "friday",
+      "dayLabel": "الجمعة",
+      "isOpen": "0",
+      "openTime": "00:00",
+      "closeTime": "00:00",
+      "sortOrder": "6"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tdayKey\tdayLabel\tisOpen\topenTime\tcloseTime\tsortOrder\n8\tsunday\tالأحد\t1\t08:00\t17:00\t0\n1\tsun\tالأحد\t1\t08:00\t17:00\t0\n2\tmon\tالاثنين\t1\t08:00\t17:00\t1\n9\tmonday\tالاثنين\t1\t08:00\t17:00\t1\n3\ttue\tالثلاثاء\t1\t08:00\t17:00\t2\n10\ttuesday\tالثلاثاء\t1\t08:00\t17:00\t2\n4\twed\tالأربعاء\t1\t08:00\t17:00\t3\n11\twednesday\tالأربعاء\t1\t08:00\t17:00\t3\n5\tthu\tالخميس\t1\t08:00\t17:00\t4\n12\tthursday\tالخميس\t1\t08:00\t17:00\t4\n6\tsat\tالسبت\t1\t08:00\t14:00\t5\n13\tsaturday\tالسبت\t1\t08:00\t14:00\t5\n7\tfri\tالجمعة\t0\t00:00\t00:00\t6\n14\tfriday\tالجمعة\t0\t00:00\t00:00\t6\n",
+  "stderr": "",
+  "execution_time_ms": 1642
+}

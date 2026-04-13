@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, name, price, discountPercent FROM products WHERE name LIKE '%تجريبي%' LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, name, price, discountPercent FROM products WHERE name LIKE '%تجريبي%' LIMIT 5;",
+  "rows": [
+    {
+      "id": "30001",
+      "name": "منتج تجريبي ",
+      "price": "5.10",
+      "discountPercent": "30"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tprice\tdiscountPercent\n30001\tمنتج تجريبي \t5.10\t30\n",
+  "stderr": "",
+  "execution_time_ms": 355
+}

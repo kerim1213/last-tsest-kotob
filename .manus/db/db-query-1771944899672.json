@@ -1,0 +1,9 @@
+{
+  "query": "\nINSERT INTO working_hours (dayKey, dayLabel, isOpen, openTime, closeTime, sortOrder)\nVALUES \n  ('sunday',    'الأحد',    1, '08:00', '17:00', 0),\n  ('monday',    'الاثنين',  1, '08:00', '17:00', 1),\n  ('tuesday',   'الثلاثاء', 1, '08:00', '17:00', 2),\n  ('wednesday', 'الأربعاء', 1, '08:00', '17:00', 3),\n  ('thursday',  'الخميس',  1, '08:00', '17:00', 4),\n  ('saturday',  'السبت',   1, '08:00', '14:00', 5),\n  ('friday',    'الجمعة',  0, '00:00', '00:00', 6)\nON DUPLICATE KEY UPDATE dayLabel = VALUES(dayLabel);\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute \nINSERT INTO working_hours (dayKey, dayLabel, isOpen, openTime, closeTime, sortOrder)\nVALUES \n  ('sunday',    'الأحد',    1, '08:00', '17:00', 0),\n  ('monday',    'الاثنين',  1, '08:00', '17:00', 1),\n  ('tuesday',   'الثلاثاء', 1, '08:00', '17:00', 2),\n  ('wednesday', 'الأربعاء', 1, '08:00', '17:00', 3),\n  ('thursday',  'الخميس',  1, '08:00', '17:00', 4),\n  ('saturday',  'السبت',   1, '08:00', '14:00', 5),\n  ('friday',    'الجمعة',  0, '00:00', '00:00', 6)\nON DUPLICATE KEY UPDATE dayLabel = VALUES(dayLabel);\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1568
+}

@@ -1,0 +1,40 @@
+{
+  "query": "SELECT * FROM categories;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT * FROM categories;",
+  "rows": [
+    {
+      "id": "2",
+      "name": "عبوات",
+      "createdAt": "2026-02-19 11:46:40",
+      "icon": "Package2"
+    },
+    {
+      "id": "3",
+      "name": "مضخات",
+      "createdAt": "2026-02-19 11:46:40",
+      "icon": "Droplets"
+    },
+    {
+      "id": "4",
+      "name": "بخاخات",
+      "createdAt": "2026-02-19 11:46:40",
+      "icon": "Wind"
+    },
+    {
+      "id": "5",
+      "name": "أغطية",
+      "createdAt": "2026-02-19 11:46:40",
+      "icon": "Crown"
+    },
+    {
+      "id": "6",
+      "name": "مطربانات",
+      "createdAt": "2026-02-19 11:46:40",
+      "icon": "Layers"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcreatedAt\ticon\n2\tعبوات\t2026-02-19 11:46:40\tPackage2\n3\tمضخات\t2026-02-19 11:46:40\tDroplets\n4\tبخاخات\t2026-02-19 11:46:40\tWind\n5\tأغطية\t2026-02-19 11:46:40\tCrown\n6\tمطربانات\t2026-02-19 11:46:40\tLayers\n",
+  "stderr": "",
+  "execution_time_ms": 444
+}

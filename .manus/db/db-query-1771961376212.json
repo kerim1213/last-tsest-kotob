@@ -1,0 +1,65 @@
+{
+  "query": "SELECT c.slug, c.name, COUNT(p.id) as productCount FROM categories c LEFT JOIN products p ON p.categoryId = c.id GROUP BY c.id, c.slug, c.name ORDER BY c.parentId, c.id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT c.slug, c.name, COUNT(p.id) as productCount FROM categories c LEFT JOIN products p ON p.categoryId = c.id GROUP BY c.id, c.slug, c.name ORDER BY c.parentId, c.id;",
+  "rows": [
+    {
+      "slug": "al-ubwat",
+      "name": "العبوات",
+      "productCount": "0"
+    },
+    {
+      "slug": "al-mawad-al-awliya",
+      "name": "المواد الأولية",
+      "productCount": "5"
+    },
+    {
+      "slug": "al-sibaghat",
+      "name": "الصباغات",
+      "productCount": "5"
+    },
+    {
+      "slug": "قسم-new",
+      "name": "قسم new",
+      "productCount": "0"
+    },
+    {
+      "slug": "ubwat-blastikiya",
+      "name": "عبوات بلاستيكية",
+      "productCount": "5"
+    },
+    {
+      "slug": "ubwat-zujajiya",
+      "name": "عبوات زجاجية",
+      "productCount": "5"
+    },
+    {
+      "slug": "mawad-kimiyaiya",
+      "name": "مواد كيميائية",
+      "productCount": "5"
+    },
+    {
+      "slug": "mawad-tabiiya",
+      "name": "مواد طبيعية",
+      "productCount": "5"
+    },
+    {
+      "slug": "sibaghat-saila",
+      "name": "صباغات سائلة",
+      "productCount": "5"
+    },
+    {
+      "slug": "sibaghat-jafa",
+      "name": "صباغات جافة",
+      "productCount": "5"
+    },
+    {
+      "slug": "فرعية-لقسم-new",
+      "name": "فرعية لقسم new",
+      "productCount": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "slug\tname\tproductCount\nal-ubwat\tالعبوات\t0\nal-mawad-al-awliya\tالمواد الأولية\t5\nal-sibaghat\tالصباغات\t5\nقسم-new\tقسم new\t0\nubwat-blastikiya\tعبوات بلاستيكية\t5\nubwat-zujajiya\tعبوات زجاجية\t5\nmawad-kimiyaiya\tمواد كيميائية\t5\nmawad-tabiiya\tمواد طبيعية\t5\nsibaghat-saila\tصباغات سائلة\t5\nsibaghat-jafa\tصباغات جافة\t5\nفرعية-لقسم-new\tفرعية لقسم new\t0\n",
+  "stderr": "",
+  "execution_time_ms": 1627
+}

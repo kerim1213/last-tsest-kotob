@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, icon FROM categories ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, name, icon FROM categories ORDER BY id;",
+  "rows": [
+    {
+      "id": "2",
+      "name": "عبوات",
+      "icon": "Package2"
+    },
+    {
+      "id": "3",
+      "name": "مضخات",
+      "icon": "Droplets"
+    },
+    {
+      "id": "4",
+      "name": "بخاخات",
+      "icon": "Wind"
+    },
+    {
+      "id": "5",
+      "name": "أغطية",
+      "icon": "Crown"
+    },
+    {
+      "id": "6",
+      "name": "مطربانات",
+      "icon": "Layers"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\ticon\n2\tعبوات\tPackage2\n3\tمضخات\tDroplets\n4\tبخاخات\tWind\n5\tأغطية\tCrown\n6\tمطربانات\tLayers\n",
+  "stderr": "",
+  "execution_time_ms": 346
+}

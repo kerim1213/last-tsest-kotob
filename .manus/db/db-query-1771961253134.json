@@ -1,0 +1,150 @@
+{
+  "query": "SELECT ca.id, ca.name, ca.slug, ca.type, c.name as category_name FROM category_attributes ca JOIN categories c ON ca.categoryId = c.id LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT ca.id, ca.name, ca.slug, ca.type, c.name as category_name FROM category_attributes ca JOIN categories c ON ca.categoryId = c.id LIMIT 20;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "الحجم",
+      "slug": "hajm",
+      "type": "select",
+      "category_name": "العبوات"
+    },
+    {
+      "id": "2",
+      "name": "المادة",
+      "slug": "madda",
+      "type": "select",
+      "category_name": "العبوات"
+    },
+    {
+      "id": "3",
+      "name": "اللون",
+      "slug": "lawn",
+      "type": "select",
+      "category_name": "العبوات"
+    },
+    {
+      "id": "4",
+      "name": "الحجم",
+      "slug": "hajm",
+      "type": "select",
+      "category_name": "عبوات بلاستيكية"
+    },
+    {
+      "id": "5",
+      "name": "نوع البلاستيك",
+      "slug": "naw-blastik",
+      "type": "select",
+      "category_name": "عبوات بلاستيكية"
+    },
+    {
+      "id": "6",
+      "name": "الشكل",
+      "slug": "shakl",
+      "type": "select",
+      "category_name": "عبوات بلاستيكية"
+    },
+    {
+      "id": "7",
+      "name": "الحجم",
+      "slug": "hajm-zujaj",
+      "type": "select",
+      "category_name": "عبوات زجاجية"
+    },
+    {
+      "id": "8",
+      "name": "الشكل",
+      "slug": "shakl-zujaj",
+      "type": "select",
+      "category_name": "عبوات زجاجية"
+    },
+    {
+      "id": "9",
+      "name": "الغطاء",
+      "slug": "ghita",
+      "type": "select",
+      "category_name": "عبوات زجاجية"
+    },
+    {
+      "id": "10",
+      "name": "النوع",
+      "slug": "naw-mawad",
+      "type": "select",
+      "category_name": "المواد الأولية"
+    },
+    {
+      "id": "11",
+      "name": "الوزن",
+      "slug": "wazn",
+      "type": "select",
+      "category_name": "المواد الأولية"
+    },
+    {
+      "id": "12",
+      "name": "الأصل",
+      "slug": "asl",
+      "type": "select",
+      "category_name": "المواد الأولية"
+    },
+    {
+      "id": "13",
+      "name": "اللون",
+      "slug": "lawn-sibagha",
+      "type": "multiselect",
+      "category_name": "الصباغات"
+    },
+    {
+      "id": "14",
+      "name": "التركيز",
+      "slug": "tarkiz",
+      "type": "multiselect",
+      "category_name": "الصباغات"
+    },
+    {
+      "id": "15",
+      "name": "الاستخدام",
+      "slug": "istikhdm",
+      "type": "multiselect",
+      "category_name": "الصباغات"
+    },
+    {
+      "id": "31",
+      "name": "الحجم",
+      "slug": "hajm",
+      "type": "select",
+      "category_name": "العبوات"
+    },
+    {
+      "id": "32",
+      "name": "المادة",
+      "slug": "madda",
+      "type": "select",
+      "category_name": "العبوات"
+    },
+    {
+      "id": "33",
+      "name": "اللون",
+      "slug": "lawn",
+      "type": "select",
+      "category_name": "العبوات"
+    },
+    {
+      "id": "34",
+      "name": "الحجم",
+      "slug": "hajm",
+      "type": "select",
+      "category_name": "عبوات بلاستيكية"
+    },
+    {
+      "id": "35",
+      "name": "نوع البلاستيك",
+      "slug": "naw-blastik",
+      "type": "select",
+      "category_name": "عبوات بلاستيكية"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tslug\ttype\tcategory_name\n1\tالحجم\thajm\tselect\tالعبوات\n2\tالمادة\tmadda\tselect\tالعبوات\n3\tاللون\tlawn\tselect\tالعبوات\n4\tالحجم\thajm\tselect\tعبوات بلاستيكية\n5\tنوع البلاستيك\tnaw-blastik\tselect\tعبوات بلاستيكية\n6\tالشكل\tshakl\tselect\tعبوات بلاستيكية\n7\tالحجم\thajm-zujaj\tselect\tعبوات زجاجية\n8\tالشكل\tshakl-zujaj\tselect\tعبوات زجاجية\n9\tالغطاء\tghita\tselect\tعبوات زجاجية\n10\tالنوع\tnaw-mawad\tselect\tالمواد الأولية\n11\tالوزن\twazn\tselect\tالمواد الأولية\n12\tالأصل\tasl\tselect\tالمواد الأولية\n13\tاللون\tlawn-sibagha\tmultiselect\tالصباغات\n14\tالتركيز\ttarkiz\tmultiselect\tالصباغات\n15\tالاستخدام\tistikhdm\tmultiselect\tالصباغات\n31\tالحجم\thajm\tselect\tالعبوات\n32\tالمادة\tmadda\tselect\tالعبوات\n33\tاللون\tlawn\tselect\tالعبوات\n34\tالحجم\thajm\tselect\tعبوات بلاستيكية\n35\tنوع البلاستيك\tnaw-blastik\tselect\tعبوات بلاستيكية\n",
+  "stderr": "",
+  "execution_time_ms": 1586
+}

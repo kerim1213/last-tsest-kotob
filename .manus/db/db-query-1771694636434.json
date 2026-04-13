@@ -1,0 +1,90 @@
+{
+  "query": "SELECT id, name, price, wholesalePrice, unitsPerCase, unitType FROM products ORDER BY id LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT id, name, price, wholesalePrice, unitsPerCase, unitType FROM products ORDER BY id LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "مضخة لوشن بلاستيك أبيض A69 سن 24",
+      "price": "9.50",
+      "wholesalePrice": "76.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "2",
+      "name": "مضخة لوشن بلاستيك أبيض A513 سن 28",
+      "price": "9.50",
+      "wholesalePrice": "76.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "3",
+      "name": "مضخة لوشن بلاستيك أبيض A515 سن 28",
+      "price": "9.50",
+      "wholesalePrice": "76.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "4",
+      "name": "مضخة لوشن بلاستيك أسود B515 سن 28",
+      "price": "9.50",
+      "wholesalePrice": "76.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "5",
+      "name": "مضخة لوشن بلاستيك أسود B70 سن 24",
+      "price": "9.50",
+      "wholesalePrice": "76.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "6",
+      "name": "مضخة لوشن بلاستيك أبيض A70 سن 24",
+      "price": "9.50",
+      "wholesalePrice": "76.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "7",
+      "name": "مضخة كريم بلاستيك أبيض A420 سن 24",
+      "price": "13.00",
+      "wholesalePrice": "104.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "8",
+      "name": "مضخة كريم بلاستيك أسود B68 سن 24",
+      "price": "17.00",
+      "wholesalePrice": "136.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "9",
+      "name": "بخاخ بلاستيك أسود B166 سن 20",
+      "price": "6.00",
+      "wholesalePrice": "48.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    },
+    {
+      "id": "10",
+      "name": "بخاخ بلاستيك أبيض E166 سن 20",
+      "price": "6.00",
+      "wholesalePrice": "48.00",
+      "unitsPerCase": "12",
+      "unitType": "قطعة"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tprice\twholesalePrice\tunitsPerCase\tunitType\n1\tمضخة لوشن بلاستيك أبيض A69 سن 24\t9.50\t76.00\t12\tقطعة\n2\tمضخة لوشن بلاستيك أبيض A513 سن 28\t9.50\t76.00\t12\tقطعة\n3\tمضخة لوشن بلاستيك أبيض A515 سن 28\t9.50\t76.00\t12\tقطعة\n4\tمضخة لوشن بلاستيك أسود B515 سن 28\t9.50\t76.00\t12\tقطعة\n5\tمضخة لوشن بلاستيك أسود B70 سن 24\t9.50\t76.00\t12\tقطعة\n6\tمضخة لوشن بلاستيك أبيض A70 سن 24\t9.50\t76.00\t12\tقطعة\n7\tمضخة كريم بلاستيك أبيض A420 سن 24\t13.00\t104.00\t12\tقطعة\n8\tمضخة كريم بلاستيك أسود B68 سن 24\t17.00\t136.00\t12\tقطعة\n9\tبخاخ بلاستيك أسود B166 سن 20\t6.00\t48.00\t12\tقطعة\n10\tبخاخ بلاستيك أبيض E166 سن 20\t6.00\t48.00\t12\tقطعة\n",
+  "stderr": "",
+  "execution_time_ms": 370
+}

@@ -1,0 +1,220 @@
+{
+  "query": "SELECT p.id, p.name, p.categoryId, c.name as catName, c.slug as catSlug FROM products p JOIN categories c ON p.categoryId = c.id WHERE p.isActive = 1 LIMIT 30;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT p.id, p.name, p.categoryId, c.name as catName, c.slug as catSlug FROM products p JOIN categories c ON p.categoryId = c.id WHERE p.isActive = 1 LIMIT 30;",
+  "rows": [
+    {
+      "id": "90016",
+      "name": "حمض الستيريك",
+      "categoryId": "60002",
+      "catName": "المواد الأولية",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90015",
+      "name": "جلسرين نباتي",
+      "categoryId": "60002",
+      "catName": "المواد الأولية",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90014",
+      "name": "سيليكون ميكا (Dimethicone)",
+      "categoryId": "60002",
+      "catName": "المواد الأولية",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90013",
+      "name": "شمع النحل الأبيض",
+      "categoryId": "60002",
+      "catName": "المواد الأولية",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90012",
+      "name": "زيت جوز الهند الخام",
+      "categoryId": "60002",
+      "catName": "المواد الأولية",
+      "catSlug": "al-mawad-al-awliya"
+    },
+    {
+      "id": "90021",
+      "name": "صبغة أسود كثيف",
+      "categoryId": "60003",
+      "catName": "الصباغات",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90020",
+      "name": "صبغة وردي فاتح",
+      "categoryId": "60003",
+      "catName": "الصباغات",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90019",
+      "name": "صبغة بني شوكولاتة",
+      "categoryId": "60003",
+      "catName": "الصباغات",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90018",
+      "name": "صبغة بيج طبيعي",
+      "categoryId": "60003",
+      "catName": "الصباغات",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90017",
+      "name": "صبغة حمراء قرمزية",
+      "categoryId": "60003",
+      "catName": "الصباغات",
+      "catSlug": "al-sibaghat"
+    },
+    {
+      "id": "90006",
+      "name": "أنبوب بلاستيكي مرن 75مل",
+      "categoryId": "60004",
+      "catName": "عبوات بلاستيكية",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90005",
+      "name": "زجاجة رذاذ بلاستيكية 150مل",
+      "categoryId": "60004",
+      "catName": "عبوات بلاستيكية",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90004",
+      "name": "علبة كريم بلاستيكية 50مل",
+      "categoryId": "60004",
+      "catName": "عبوات بلاستيكية",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90003",
+      "name": "زجاجة بلاستيكية مع مضخة 200مل",
+      "categoryId": "60004",
+      "catName": "عبوات بلاستيكية",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90002",
+      "name": "زجاجة بلاستيكية شفافة 100مل",
+      "categoryId": "60004",
+      "catName": "عبوات بلاستيكية",
+      "catSlug": "ubwat-blastikiya"
+    },
+    {
+      "id": "90011",
+      "name": "زجاجة زجاجية مربعة 75مل",
+      "categoryId": "60005",
+      "catName": "عبوات زجاجية",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90010",
+      "name": "برطمان زجاجي واسع 200مل",
+      "categoryId": "60005",
+      "catName": "عبوات زجاجية",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90009",
+      "name": "زجاجة زجاجية مع رذاذ 30مل",
+      "categoryId": "60005",
+      "catName": "عبوات زجاجية",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90008",
+      "name": "قارورة زجاجية مستديرة 100مل",
+      "categoryId": "60005",
+      "catName": "عبوات زجاجية",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "90007",
+      "name": "زجاجة زجاجية فاخرة 50مل",
+      "categoryId": "60005",
+      "catName": "عبوات زجاجية",
+      "catSlug": "ubwat-zujajiya"
+    },
+    {
+      "id": "120005",
+      "name": "حامض الخليك",
+      "categoryId": "90001",
+      "catName": "مواد كيميائية",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120004",
+      "name": "هيدروكسيد الصوديوم",
+      "categoryId": "90001",
+      "catName": "مواد كيميائية",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120003",
+      "name": "كلوريد الكالسيوم",
+      "categoryId": "90001",
+      "catName": "مواد كيميائية",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120002",
+      "name": "صودا الخبز الصناعية",
+      "categoryId": "90001",
+      "catName": "مواد كيميائية",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120001",
+      "name": "حامض الستريك",
+      "categoryId": "90001",
+      "catName": "مواد كيميائية",
+      "catSlug": "mawad-kimiyaiya"
+    },
+    {
+      "id": "120010",
+      "name": "سليلوز الخشب",
+      "categoryId": "90002",
+      "catName": "مواد طبيعية",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120009",
+      "name": "صمغ الغوار",
+      "categoryId": "90002",
+      "catName": "مواد طبيعية",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120008",
+      "name": "نشا الذرة",
+      "categoryId": "90002",
+      "catName": "مواد طبيعية",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120007",
+      "name": "زيت جوز الهند الخام",
+      "categoryId": "90002",
+      "catName": "مواد طبيعية",
+      "catSlug": "mawad-tabiiya"
+    },
+    {
+      "id": "120006",
+      "name": "شمع النحل الطبيعي",
+      "categoryId": "90002",
+      "catName": "مواد طبيعية",
+      "catSlug": "mawad-tabiiya"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcategoryId\tcatName\tcatSlug\n90016\tحمض الستيريك\t60002\tالمواد الأولية\tal-mawad-al-awliya\n90015\tجلسرين نباتي\t60002\tالمواد الأولية\tal-mawad-al-awliya\n90014\tسيليكون ميكا (Dimethicone)\t60002\tالمواد الأولية\tal-mawad-al-awliya\n90013\tشمع النحل الأبيض\t60002\tالمواد الأولية\tal-mawad-al-awliya\n90012\tزيت جوز الهند الخام\t60002\tالمواد الأولية\tal-mawad-al-awliya\n90021\tصبغة أسود كثيف\t60003\tالصباغات\tal-sibaghat\n90020\tصبغة وردي فاتح\t60003\tالصباغات\tal-sibaghat\n90019\tصبغة بني شوكولاتة\t60003\tالصباغات\tal-sibaghat\n90018\tصبغة بيج طبيعي\t60003\tالصباغات\tal-sibaghat\n90017\tصبغة حمراء قرمزية\t60003\tالصباغات\tal-sibaghat\n90006\tأنبوب بلاستيكي مرن 75مل\t60004\tعبوات بلاستيكية\tubwat-blastikiya\n90005\tزجاجة رذاذ بلاستيكية 150مل\t60004\tعبوات بلاستيكية\tubwat-blastikiya\n90004\tعلبة كريم بلاستيكية 50مل\t60004\tعبوات بلاستيكية\tubwat-blastikiya\n90003\tزجاجة بلاستيكية مع مضخة 200مل\t60004\tعبوات بلاستيكية\tubwat-blastikiya\n90002\tزجاجة بلاستيكية شفافة 100مل\t60004\tعبوات بلاستيكية\tubwat-blastikiya\n90011\tزجاجة زجاجية مربعة 75مل\t60005\tعبوات زجاجية\tubwat-zujajiya\n90010\tبرطمان زجاجي واسع 200مل\t60005\tعبوات زجاجية\tubwat-zujajiya\n90009\tزجاجة زجاجية مع رذاذ 30مل\t60005\tعبوات زجاجية\tubwat-zujajiya\n90008\tقارورة زجاجية مستديرة 100مل\t60005\tعبوات زجاجية\tubwat-zujajiya\n90007\tزجاجة زجاجية فاخرة 50مل\t60005\tعبوات زجاجية\tubwat-zujajiya\n120005\tحامض الخليك\t90001\tمواد كيميائية\tmawad-kimiyaiya\n120004\tهيدروكسيد الصوديوم\t90001\tمواد كيميائية\tmawad-kimiyaiya\n120003\tكلوريد الكالسيوم\t90001\tمواد كيميائية\tmawad-kimiyaiya\n120002\tصودا الخبز الصناعية\t90001\tمواد كيميائية\tmawad-kimiyaiya\n120001\tحامض الستريك\t90001\tمواد كيميائية\tmawad-kimiyaiya\n120010\tسليلوز الخشب\t90002\tمواد طبيعية\tmawad-tabiiya\n120009\tصمغ الغوار\t90002\tمواد طبيعية\tmawad-tabiiya\n120008\tنشا الذرة\t90002\tمواد طبيعية\tmawad-tabiiya\n120007\tزيت جوز الهند الخام\t90002\tمواد طبيعية\tmawad-tabiiya\n120006\tشمع النحل الطبيعي\t90002\tمواد طبيعية\tmawad-tabiiya\n",
+  "stderr": "",
+  "execution_time_ms": 1557
+}

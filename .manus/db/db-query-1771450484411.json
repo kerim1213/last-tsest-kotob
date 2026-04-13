@@ -1,0 +1,9 @@
+{
+  "query": "SELECT pi.id, pi.productId, pi.imageUrl, p.name FROM product_images pi JOIN products p ON pi.productId = p.id LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3tLhuPmubh6fRi2.5638c114545e --database 4vyF3qS7QEJ6wKBKzNPiYX --execute SELECT pi.id, pi.productId, pi.imageUrl, p.name FROM product_images pi JOIN products p ON pi.productId = p.id LIMIT 10;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 366
+}
